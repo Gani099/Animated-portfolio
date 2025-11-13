@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SriGanesh — Full Stack Developer</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="SriGanesh — Full Stack Developer. Portfolio showcasing projects like Ditto (Spotify clone), YouTube clone, and electronics projects." />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">SriGanesh</div>
+      <nav class="menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <div class="eyebrow">Full Stack Developer</div>
+        <h1>BUILDING IDEAS INTO REALITY</h1>
+        <p class="subtitle">I create responsive web apps and products that combine thoughtful UI with reliable backend systems.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#projects">Explore My Work</a>
+          <a class="btn ghost" href="#contact">Hire Me</a>
+        </div>
+
+        <ul class="mini-info">
+          <li><strong>Featured:</strong> Ditto — Spotify Clone</li>
+          <li><strong>Languages:</strong> JavaScript, Python</li>
+        </ul>
+      </div>
+
+      <div class="hero-right">
+        <!-- Replace 'hero.jpg' with your photo file. Keep filename or update the src. -->
+        <div class="photo-wrap">
+          <img src="./img.png" alt="SriGanesh — Full Stack Developer" id="heroPhoto">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container fade-up">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <div>
+          <p>
+            I’m <strong>SriGanesh</strong>, a professional Full Stack Developer focused on building performant and accessible web applications.
+            I specialize in JavaScript-based frontends and Node.js backends, and I enjoy bringing product ideas to life from concept to deployment.
+          </p>
+          <p>
+            I value clean code, clear UX, and fast-loading interfaces. I am open to job opportunities and freelance projects.
+          </p>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat">
+            <div class="stat-num">3+</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">2+</div>
+            <div class="stat-label">Years Learning</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">Always</div>
+            <div class="stat-label">Curious</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="container fade-up">
+      <h2 class="section-title">Projects</h2>
+      <div class="products-grid">
+        <article class="card">
+          <div class="card-thumb ditto"></div>
+          <div class="card-body">
+            <h3>Ditto — Spotify Clone</h3>
+            <p>React frontend + Node.js backend. Playlist management, search, and audio playback integration (demo available).</p>
+            <div class="tags"><span>React</span><span>Node.js</span><span>REST API</span></div>
+            <a class="btn small" href="#" onclick="projectDetails('Ditto')">View Details</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb youtube"></div>
+          <div class="card-body">
+            <h3>YouTube Clone</h3>
+            <p>Video browsing and search UI with simulated playback. Focused on responsive layout and content filtering.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <a class="btn small" href="#" onclick="projectDetails('YouTube Clone')">View Details</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb smarthome"></div>
+          <div class="card-body">
+            <h3>Smart Home Automation</h3>
+            <p>IoT project using NodeMCU for home control. Integrates web UI with device control over Wi-Fi.</p>
+            <div class="tags"><span>IoT</span><span>MQTT</span><span>NodeMCU</span></div>
+            <a class="btn small" href="#" onclick="projectDetails('Smart Home Automation')">View Details</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb robot"></div>
+          <div class="card-body">
+            <h3>Obstacle Avoider Robot</h3>
+            <p>Arduino-based robot using ultrasonic sensors for obstacle detection and autonomous navigation.</p>
+            <div class="tags"><span>Arduino</span><span>C++</span><span>Sensors</span></div>
+            <a class="btn small" href="#" onclick="projectDetails('Obstacle Avoider Robot')">View Details</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="container fade-up">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">Express</div>
+        <div class="skill">MongoDB</div>
+        <div class="skill">Python</div>
+        <div class="skill">REST APIs</div>
+        <div class="skill">Git</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">Deployment (Netlify / Heroku)</div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container fade-up contact-section">
+      <h2 class="section-title">Contact</h2>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Let's connect</h3>
+          <p>Email me at <a href="mailto:sriganesh9959@gmail.com">sriganesh9959@gmail.com</a></p>
+          <p>Phone: <a href="tel:+919441386189">+91 94413 86189</a></p>
+          <div class="socials">
+            <!-- Add your GitHub/LinkedIn URLs if you want -->
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" onsubmit="return handleContact(event)">
+          <label>
+            Name
+            <input name="name" type="text" required>
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© <span id="year"></span> SriGanesh — Full Stack Developer</div>
+    <div>Made with HTML, CSS & JavaScript</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
